@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Local Vector Database
+interview_db_local/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac System Files
+.DS_Store

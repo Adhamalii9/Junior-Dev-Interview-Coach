@@ -1,0 +1,8 @@
+Topic: ASP.NET Core Middleware
+Definition: Software components assembled into an app pipeline to handle requests and responses.
+
+Topic: Dependency Injection (DI)
+Concept: A design pattern used to achieve Inversion of Control (IoC) between classes and their dependencies.
+
+Topic: Entity Framework Core (EF Core)
+Definition: An open-source, lightweight, extensible, and cross-platform Object-Relational Mapper (ORM).
